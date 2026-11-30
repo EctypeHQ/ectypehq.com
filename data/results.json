@@ -1,12 +1,12 @@
 {
   "$comment": "Facts quoted on the site that are not in the head-to-head summary. The head-to-head numbers live in data/compete.json, built by tools/update_data.py from shared/compete-summary.json. Field reference: tools/update_data.py.",
   "versions": {
-    "ectype": "0.3.0",
+    "ectype": "0.3.1",
     "format": "0.5.0",
     "python": ["3.11", "3.12", "3.13"]
   },
   "tests": {
-    "count": 3498,
+    "count": 3828,
     "qualifier": ""
   },
   "validation": {

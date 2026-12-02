@@ -9,6 +9,6 @@ export const SITE = {
   usecases: "https://github.com/EctypeHQ/ectype/blob/main/docs/use-cases.md",
   privacy: "https://github.com/EctypeHQ/ectype/blob/main/docs/guide/12-privacy.md",
   privacyref: "https://github.com/EctypeHQ/ectype/blob/main/docs/results/privacy-reference.md",
-  release: "https://github.com/EctypeHQ/ectype/releases/tag/v0.3.0",
+  release: "https://github.com/EctypeHQ/ectype/releases/tag/v0.3.2",
   mcp: "https://github.com/EctypeHQ/ectype-mcp",
 };
